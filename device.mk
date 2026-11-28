@@ -262,6 +262,9 @@ $(call soong_config_set,lineage_health,charging_control_charging_disabled,1)
 $(call soong_config_set,lineage_health,charging_control_charging_enabled,0)
 $(call soong_config_set,lineage_health,charging_control_charging_path,/sys/class/power_supply/battery/device/force_charging_disable)
 $(call soong_config_set_bool,lineage_health,charging_control_supports_bypass,false)
+$(call soong_config_set_bool,lineage_health,charging_control_supports_current,true)
+$(call soong_config_set,lineage_health,charging_control_current_path,/sys/class/qcom-battery/restrict_cur)
+$(call soong_config_set,lineage_health,charging_control_current_enable_path,/sys/class/qcom-battery/restrict_chg)
 
 # LiveDisplay
 PRODUCT_PACKAGES += \

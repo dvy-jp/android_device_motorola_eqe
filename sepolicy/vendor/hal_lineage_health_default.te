@@ -1,0 +1,5 @@
+# Allow the Lineage Health HAL to control the battery charging current node
+# (/sys/class/qcom-battery/restrict_cur and restrict_chg), labeled
+# vendor_sysfs_battery_supply on this SoC.
+allow hal_lineage_health_default vendor_sysfs_battery_supply:dir search;
+allow hal_lineage_health_default vendor_sysfs_battery_supply:file rw_file_perms;

@@ -651,3 +651,7 @@ subsystem mem_buf_vm
 /sys/devices/platform/soc/*.spi/spi_master/spi0/spi0.*/touchscreen/*    double_tap_pressed    0664    system  system
 /sys/devices/platform/soc/*.spi/spi_master/spi0/spi0.*/touchscreen/*    udfps_enabled         0664    system  system
 /sys/devices/platform/soc/*.spi/spi_master/spi0/spi0.*/touchscreen/*    udfps_pressed         0664    system  system
+
+# ValkyOS: charging current limit nodes owned by system for the Lineage Health HAL
+/sys/class/qcom-battery  restrict_cur  0660  system  system
+/sys/class/qcom-battery  restrict_chg  0660  system  system
